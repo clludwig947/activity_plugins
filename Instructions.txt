@@ -1,0 +1,18 @@
+Create a new repository on GitHub named activity_plugins. Then, clone the repository into your local AMPPS www directory through Visual Studio Code. Within it, create a new file named index.html.
+
+Login to your local WordPress installation and navigate to Appearances > Themes. Browse the featured, popular, and newest themes. Then choose one free theme to install and activate. Explore the customization options available for the theme you selected.
+
+Next, navigate to Plugins > Add New. Search for a free plug-in that you think would improve a site’s performance, security, or usability. Install and activate the plug-in.
+
+Add the following elements to index.html:
+
+A heading 1 with the text “Exploring WordPress Customization”
+A paragraph with your first and last name
+A paragraph with the current date
+Add an additional paragraph that explains which theme and plug-in you chose, why you selected them, and how they changed or extended your WordPress site. 
+
+Make sure you are within the my-app project directory in the Terminal,  then run npm install, followed by npm run dev to update the project and start the development environment. Ctrl + click the localhost address provided in the Terminal to launch the application in your browser.
+
+Take a screenshot of your WordPress dashboard with your activated theme and plug-in, and save it as activity_wordpress.
+
+Your submission must contain the link to your GitHub repository as a text entry. 
